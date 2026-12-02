@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pupusas &amp; Baleadas — Salvadoran &amp; Honduran Food in Charlotte, NC</title>
+<meta name="description" content="Pupusas & Baleadas, 5015 N Tryon St Ste 120, Charlotte, NC. Authentic Salvadoran and Honduran food made fresh every day. Pupusas $4.25, baleadas, desayunos, sopas, tacos and more. Order online, takeout or dine in.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#6a9a1f;--green-dark:#557a15;--red:#c0392b;--orange:#e67e22;--ink:#161616;--grey:#5a5a5a;--line:#e8e4dc;--cream:#faf7f1;--warm:#fdf3e7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);font-weight:700}
+h3{font-size:1.25rem}
+p{color:var(--grey)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.center{text-align:center}
+.center p{max-width:640px;margin:14px auto 0}
+section{padding:84px 0}
+.divider{width:64px;height:3px;background:var(--green);margin:18px auto 0;border-radius:2px}
+.divider.left{margin-left:0}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.header-in{max-width:1180px;margin:0 auto;padding:12px 22px;display:flex;align-items:center;gap:28px}
+.logo{text-decoration:none;line-height:1;flex-shrink:0}
+.logo b{display:block;font-family:'Fraunces',Georgia,serif;font-size:1.45rem;font-weight:900;color:var(--green-dark);letter-spacing:.02em}
+.logo span{display:block;font-size:.68rem;font-weight:800;letter-spacing:.34em;color:var(--red);margin-top:3px}
+nav{margin-left:auto;display:flex;gap:26px;align-items:center}
+nav a{font-size:.92rem;font-weight:600;color:#333;text-decoration:none}
+nav a:hover{color:var(--green-dark)}
+.btn{display:inline-block;background:var(--green);color:#fff;font-weight:700;font-size:.95rem;padding:12px 24px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;box-shadow:0 6px 18px rgba(106,154,31,.28)}
+.btn:hover{background:var(--green-dark);transform:translateY(-1px)}
+.btn.warm{background:var(--red);box-shadow:0 6px 18px rgba(192,57,43,.25)}
+.btn.warm:hover{background:#a93226}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid #ddd;box-shadow:none}
+.btn.ghost:hover{border-color:var(--green);color:var(--green-dark)}
+.btn.small{padding:9px 18px;font-size:.88rem}
+/* hero */
+.hero{position:relative;min-height:560px;display:flex;align-items:flex-end;padding:0;color:#fff;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.18) 0%,rgba(0,0,0,.08) 45%,rgba(0,0,0,.78) 100%)}
+.hero-in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:90px 22px 64px;width:100%}
+.hero .rating{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.94);color:var(--ink);border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:700;margin-bottom:18px}
+.hero .rating b{color:var(--orange)}
+.hero h1{font-size:clamp(2.6rem,6.5vw,4.4rem);font-weight:900;color:#fff;max-width:760px}
+.hero h1 em{font-style:normal;color:#ffd166}
+.hero p{color:rgba(255,255,255,.92);font-size:1.15rem;max-width:620px;margin:16px 0 26px}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.hero .phone{color:#fff;font-weight:700;text-decoration:none;border-bottom:2px solid rgba(255,255,255,.6);padding-bottom:2px}
+.hero .credit{position:relative;z-index:2;font-size:.72rem;color:rgba(255,255,255,.75);padding:0 22px 14px;max-width:1180px;margin:0 auto;width:100%}
+/* featured carousel */
+.featured-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px;flex-wrap:wrap}
+.featured-head a{font-weight:700;color:var(--green-dark);text-decoration:none;border-bottom:2px solid var(--green)}
+.carousel{display:flex;gap:18px;overflow-x:auto;padding:6px 4px 18px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.carousel::-webkit-scrollbar{height:8px}
+.carousel::-webkit-scrollbar-thumb{background:#ddd;border-radius:4px}
+.dish-card{flex:0 0 248px;scroll-snap-align:start;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;transition:transform .2s ease,box-shadow .2s ease}
+.dish-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.10)}
+.dish-card .ph{height:168px;overflow:hidden;background:var(--cream)}
+.dish-card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.dish-card:hover .ph img{transform:scale(1.05)}
+.dish-card .bd{padding:16px 16px 18px}
+.dish-card h3{font-size:1.08rem}
+.dish-card p{font-size:.9rem;margin-top:4px}
+.price{font-weight:800;color:var(--red);font-size:1.05rem;margin-top:8px}
+/* text blocks */
+.intro{padding:88px 0}
+.intro h2{margin-top:10px}
+.story-row{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:28px 0}
+.story-row img{border-radius:22px;width:100%;height:340px;object-fit:cover;box-shadow:0 18px 40px rgba(0,0,0,.12)}
+.story-row h2{font-size:clamp(1.7rem,3vw,2.3rem)}
+.story-row p{margin:14px 0 22px}
+.tag{display:inline-block;background:var(--warm);color:#8a4b12;font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:12px}
+.order-ways{background:var(--cream)}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.way{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px 26px}
+.way .n{font-family:'Fraunces',serif;font-size:2rem;font-weight:900;color:var(--green)}
+.way h3{margin:8px 0 6px}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.gallery figure{border-radius:18px;overflow:hidden;position:relative}
+.gallery img{width:100%;height:280px;object-fit:cover;transition:transform .35s ease}
+.gallery figure:hover img{transform:scale(1.04)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;font-size:.85rem;font-weight:600}
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px;text-align:left}
+.review{border:1px solid var(--line);border-radius:18px;padding:26px;background:#fff}
+.review .stars{color:var(--orange);letter-spacing:2px;font-size:1.05rem}
+.review p{color:#333;margin:12px 0 16px;font-size:1rem}
+.review footer{font-size:.88rem;color:var(--grey)}
+.review footer b{color:var(--ink)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:30px}
+.chip{border:1.5px solid #ddd;border-radius:999px;padding:9px 18px;font-weight:700;font-size:.9rem;background:#fff}
+/* FAQ */
+.faq{max-width:760px;margin:36px auto 0;text-align:left}
+.faq details{border-bottom:1px solid var(--line);padding:18px 4px}
+.faq summary{font-weight:700;font-size:1.05rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--green-dark);font-size:1.3rem;line-height:1}
+.faq details[open ] summary::after{content:"–"}
+.faq p{margin-top:10px}
+/* location */
+.location{background:var(--cream)}
+.loc-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;margin-top:36px;align-items:stretch}
+.loc-map{border-radius:22px;overflow:hidden;min-height:360px;position:relative;display:block}
+.loc-map img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.loc-map span{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:999px;padding:9px 16px;font-weight:700;font-size:.9rem;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.loc-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px}
+.loc-card h3{font-size:1.35rem;margin-bottom:6px}
+.loc-card .row{padding:14px 0;border-bottom:1px solid var(--line);font-size:.98rem}
+.loc-card .row:last-of-type{border-bottom:0}
+.loc-card .row b{display:block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);margin-bottom:3px}
+.loc-card a{color:var(--green-dark);font-weight:700;text-decoration:none}
+.loc-card .btn{margin-top:18px;width:100%;text-align:center}
+.hours-line{display:flex;justify-content:space-between;font-size:.95rem;padding:3px 0}
+/* menu */
+.menu-layout{display:grid;grid-template-columns:250px 1fr;gap:36px;align-items:start}
+.menu-side{position:sticky;top:96px}
+.menu-side input{width:100%;padding:12px 14px;border:1.5px solid #ddd;border-radius:12px;font:inherit;font-size:.95rem;margin-bottom:14px}
+.menu-side nav{display:flex;flex-direction:column}
+.menu-side nav a{padding:9px 12px;border-radius:10px;font-weight:600;text-decoration:none;color:#333;font-size:.95rem}
+.menu-side nav a:hover,.menu-side nav a.active{background:var(--cream);color:var(--green-dark)}
+.menu-side .note{font-size:.85rem;margin-top:16px}
+.cat{margin-bottom:44px;scroll-margin-top:110px}
+.cat h2{font-size:1.7rem;padding-bottom:12px;border-bottom:2px solid var(--ink);margin-bottom:20px}
+.dishes{display:grid;grid-template-columns:1fr 1fr;gap:14px 22px}
+.dish{display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.dish h3{font-family:'Archivo',sans-serif;font-size:1.02rem;font-weight:700}
+.dish p{font-size:.9rem;margin-top:2px}
+.dish .price{white-space:nowrap;margin-top:0}
+.most{display:flex;gap:14px;overflow-x:auto;padding:4px 2px 16px;margin-bottom:30px}
+.most .dish-card{flex-basis:220px}
+/* footer */
+footer{background:#161616;color:#bbb;padding:52px 0 30px}
+footer .f-in{max-width:1180px;margin:0 auto;padding:0 22px;display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+footer .logo b{color:#fff}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer nav a{color:#ddd;text-decoration:none;font-weight:600;font-size:.92rem}
+footer small{display:block;max-width:1180px;margin:34px auto 0;padding:18px 22px 0;border-top:1px solid #333;color:#888;font-size:.82rem}
+@media (max-width:860px){
+ nav{display:none}
+ .story-row,.loc-grid,.ways,.reviews{grid-template-columns:1fr}
+ .gallery{grid-template-columns:1fr 1fr}
+ .menu-layout{grid-template-columns:1fr}
+ .menu-side{position:static}
+ .menu-side nav{flex-direction:row;flex-wrap:wrap}
+ section{padding:60px 0}
+ .hero{min-height:480px}
+ .dishes{grid-template-columns:1fr}
+}
+@media (max-width:560px){.gallery{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-in">
+    <a class="logo" href="#top"><b>PUPUSAS &amp; BALEADAS</b><span>LATIN FOOD</span></a>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#story">Our Story</a>
+      <a href="#order">Catering</a>
+      <a href="#location">Contact</a>
+      <a class="btn small" href="https://www.ubereats.com/store/pupusas-y-baleadas-charlotte-nc/c90MUByNRSeGY5M7lRnaTQ" target="_blank" rel="noopener">Order online</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <img class="bg" src="https://tb-static.uber.com/prod/image-proc/processed_images/c85802402fb269a1b8997fd1248f5eab/bb3c0a72d9475b425c5ee9e6ea716d2f.webp" alt="Pupusas and baleadas served at Pupusas &amp; Baleadas in Charlotte" onerror="this.style.display='none'">
+  <div class="hero-in">
+    <span class="rating"><b>★ 4.6</b> · 130 Google reviews</span>
+    <h1>Best Pupusas &amp; Baleadas <em>in Charlotte</em></h1>
+    <p>Authentic Salvadoran &amp; Honduran food, made fresh every day on N Tryon St — pupusas hot off the griddle, giant baleadas, and breakfasts worth waking up for.</p>
+    <div class="actions">
+      <a class="btn" href="https://www.ubereats.com/store/pupusas-y-baleadas-charlotte-nc/c90MUByNRSeGY5M7lRnaTQ" target="_blank" rel="noopener">Order online</a>
+      <a class="btn ghost" href="#menu">See the menu</a>
+      <a class="phone" href="tel:+17049005600">(704) 900-5600</a>
+    </div>
+  </div>
+  <p class="credit">Photo: Pupusas &amp; Baleadas on Uber Eats. Menu prices are from Uber Eats, read Dec 2, 2026 — delivery prices may differ slightly.</p>
+</section>
+
+<!-- FEATURED -->
+<section>
+  <div class="wrap">
+    <div class="featured-head">
+      <div><p class="eyebrow">Featured</p><h2>Most ordered, right now</h2></div>
+      <a href="#menu">View menu →</a>
+    </div>
+    <div class="carousel">
+      <article class="dish-card"><div class="ph"><img src="https://img.cdn4dd.com/cdn-cgi/image/fit=cover,width=1000,height=300,format=auto,quality=80/https://doordash-static.s3.amazonaws.com/media/store/header/fc5a29f4-2057-4ed5-87d6-045883b42e43.jpg" alt="Pupusas &amp; Baleadas dishes" loading="lazy"></div><div class="bd"><h3>Pupusa Revuelta</h3><p>Beans, pork &amp; cheese — the house favourite.</p><p class="price">$4.25</p></div></article>
+      <article class="dish-card"><div class="ph"><img src="https://tb-static.uber.com/prod/image-proc/processed_images/c85802402fb269a1b8997fd1248f5eab/bb3c0a72d9475b425c5ee9e6ea716d2f.webp" alt="Loca pupusa" loading="lazy"></div><div class="bd"><h3>Loca</h3><p>Pizza-sized pupusa with beans, cheese, loroco &amp; pork rinds.</p><p class="price">$14.00</p></div></article>
+      <article class="dish-card"><div class="ph"><img src="https://img.cdn4dd.com/p/fit=contain,width=1200,height=76,format=auto,quality=95/media/restaurant/cover_square/0835161c-8b21-45aa-a18b-6c40d762c6af.jpg" alt="Baleada" loading="lazy"></div><div class="bd"><h3>Baleada #4</h3><p>Beans, cheese, cream &amp; eggs, plus chicken or steak.</p><p class="price">$8.00</p></div></article>
+      <article class="dish-card"><div class="ph"><img src="https://tb-static.uber.com/prod/image-proc/processed_images/c85802402fb269a1b8997fd1248f5eab/bb3c0a72d9475b425c5ee9e6ea716d2f.webp" alt="Tipico breakfast" loading="lazy"></div><div class="bd"><h3>Tipico</h3><p>The classic Salvadoran breakfast plate.</p><p class="price">$11.85</p></div></article>
+      <article class="dish-card"><div class="ph"><img src="https://img.cdn4dd.com/cdn-cgi/image/fit=cover,width=1000,height=300,format=auto,quality=80/https://doordash-static.s3.amazonaws.com/media/store/header/fc5a29f4-2057-4ed5-87d6-045883b42e43.jpg" alt="Pollo con tajadas" loading="lazy"></div><div class="bd"><h3>Pollo Con Tajadas</h3><p>Chicken with fried plantain slices.</p><p class="price">$18.50</p></div></article>
+      <article class="dish-card"><div class="ph"><img src="https://tb-static.uber.com/prod/image-proc/processed_images/c85802402fb269a1b8997fd1248f5eab/bb3c0a72d9475b425c5ee9e6ea716d2f.webp" alt="Horchata" loading="lazy"></div><div class="bd"><h3>Horchata · 32 oz</h3><p>Cold, sweet, made to go with pupusas.</p><p class="price">$7.00</p></div></article>
+    </div>
+    <p style="font-size:.85rem">Photos above are the restaurant's own Uber Eats / DoorDash listing photos. Dish photos are illustrative of the dish shown — individual dish photos were not published for every item.</p>
+  </div>
+</section>
+
+<!-- WELCOME -->
+<section class="intro center" style="padding-top:20px">
+  <div class="wrap">
+    <p class="eyebrow">Welcome to Pupusas &amp; Baleadas</p>
+    <h2>Real Latin food, made fresh every day</h2>
+    <div class="divider"></div>
+    <p>On N Tryon St in Charlotte, Pupusas &amp; Baleadas serves the food Salvadoran and Honduran families actually cook at home — griddle pupusas stuffed to order, flour-tortilla baleadas piled high, slow soups, and breakfasts that feed a whole table. No own website, no fuss: just walk in, call, or order online.</p>
+  </div>
+</section>
+
+<!-- STORY ROWS -->
+<section id="story" style="padding-top:0">
+  <div class="wrap">
+    <div class="story-row">
+      <div><span class="tag">Our story</span><h2>Serving Charlotte with authentic flavor</h2><p>Every pupusa is made to order — cheese, loroco, chicharrón, beans, chicken, or revuelta, all $4.25 — and every baleada starts with a house-made flour tortilla. Regulars come back for the same reason the reviews keep saying it: the food tastes homemade, and the portions are generous.</p><a class="btn ghost" href="#menu">Explore Our Menu</a></div>
+      <img src="https://img.cdn4dd.com/cdn-cgi/image/fit=cover,width=1000,height=300,format=auto,quality=80/https://doordash-static.s3.amazonaws.com/media/store/header/fc5a29f4-2057-4ed5-87d6-045883b42e43.jpg" alt="Dishes at Pupusas &amp; Baleadas" loading="lazy">
+    </div>
+    <div class="story-row">
+      <img src="https://tb-static.uber.com/prod/image-proc/processed_images/c85802402fb269a1b8997fd1248f5eab/bb3c0a72d9475b425c5ee9e6ea716d2f.webp" alt="Food at Pupusas &amp; Baleadas" loading="lazy">
+      <div><span class="tag">Our menu</span><h2>From pupusas to sopa de mariscos</h2><p>It's a big menu, and it's all priced: pupusas and baleadas, desayunos like Tipico and Desayuno Bonanza, sopas, pollo dishes, almuerzo, mariscos, Mexican dishes, tacos, kids' plates, desserts, and horchata. The Loca — a pizza-sized pupusa — fed five people, according to one November 2026 review.</p><a class="btn ghost" href="#menu">See the full menu</a></div>
+    </div>
+    <div class="story-row">
+      <div><span class="tag">Clean, casual &amp; family-friendly</span><h2>Comfortable dining, friendly vibe</h2><p>Inside is bright and casual — white folding chairs, floral tablecloths, orange walls, food photos on the walls. It's the kind of place families settle into for breakfast or lunch, and where a first-time visitor gets pointed to the right pupusa.</p><a class="btn ghost" href="#location">Visit us</a></div>
+      <img src="https://img.cdn4dd.com/p/fit=contain,width=1200,height=76,format=auto,quality=95/media/restaurant/cover_square/0835161c-8b21-45aa-a18b-6c40d762c6af.jpg" alt="Pupusas &amp; Baleadas storefront photo" loading="lazy">
+    </div>
+    <div class="story-row">
+      <img src="https://tb-static.uber.com/prod/image-proc/processed_images/c85802402fb269a1b8997fd1248f5eab/bb3c0a72d9475b425c5ee9e6ea716d2f.webp" alt="Fresh food at Pupusas &amp; Baleadas" loading="lazy">
+      <div><span class="tag">Great food, fair prices</span><h2>Great food, fair prices, real service</h2><p>Pupusas at $4.25, baleadas from $5.00, breakfasts from $9.30. Google reviewers give it 4.6 stars from 130 reviews — and the most recent ones, from 2026, keep coming back to the same words: authentic, fresh, and great customer service.</p><a class="btn ghost" href="#reviews">Read the reviews</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- EASY WAYS TO ORDER -->
+<section class="order-ways" id="order">
+  <div class="wrap center">
+    <p class="eyebrow">Easy ways to order</p>
+    <h2>Dine in, take out, or get it delivered</h2>
+    <div class="divider"></div>
+    <div class="ways">
+      <div class="way"><div class="n">01</div><h3>Dine in</h3><p>Come in for breakfast, lunch, or dinner — open 8 AM to 9 PM every day at 5015 N Tryon St, Ste 120.</p></div>
+      <div class="way"><div class="n">02</div><h3>Takeout</h3><p>Call <a href="tel:+17049005600" style="color:var(--green-dark);font-weight:700">(704) 900-5600</a> and your order will be ready to pick up.</p></div>
+      <div class="way"><div class="n">03</div><h3>Delivery</h3><p>Order on Uber Eats or DoorDash — the full menu is on both, with delivery to the Charlotte area.</p></div>
+    </div>
+    <p style="margin-top:28px"><a class="btn" href="https://www.ubereats.com/store/pupusas-y-baleadas-charlotte-nc/c90MUByNRSeGY5M7lRnaTQ" target="_blank" rel="noopener">Order Now</a> &nbsp; <a class="btn ghost" href="https://www.doordash.com/store/Pupusas-Baleadas-Charlotte-36580721/" target="_blank" rel="noopener">Order on DoorDash</a></p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section>
+  <div class="wrap center">
+    <p class="eyebrow">From our kitchen</p>
+    <h2>Real Latin food, made fresh every day</h2>
+    <div class="divider"></div>
+    <div class="gallery">
+      <figure><img src="https://tb-static.uber.com/prod/image-proc/processed_images/c85802402fb269a1b8997fd1248f5eab/bb3c0a72d9475b425c5ee9e6ea716d2f.webp" alt="Food at Pupusas &amp; Baleadas" loading="lazy"><figcaption>Fresh off the griddle — Uber Eats photo</figcaption></figure>
+      <figure><img src="https://img.cdn4dd.com/cdn-cgi/image/fit=cover,width=1000,height=300,format=auto,quality=80/https://doordash-static.s3.amazonaws.com/media/store/header/fc5a29f4-2057-4ed5-87d6-045883b42e43.jpg" alt="Pupusas &amp; Baleadas on DoorDash" loading="lazy"><figcaption>The menu, ready to order — DoorDash photo</figcaption></figure>
+      <figure><img src="https://img.cdn4dd.com/p/fit=contain,width=1200,height=76,format=auto,quality=95/media/restaurant/cover_square/0835161c-8b21-45aa-a18b-6c40d762c6af.jpg" alt="Pupusas &amp; Baleadas storefront" loading="lazy"><figcaption>5015 N Tryon St — DoorDash photo</figcaption></figure>
+    </div>
+    <p style="margin-top:16px;font-size:.88rem">Photos are the restaurant's own Uber Eats and DoorDash listing photos. No other verified food photos were published for this restaurant.</p>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" style="padding-top:20px">
+  <div class="wrap center">
+    <p class="eyebrow">Stop by anytime</p>
+    <h2>What Charlotte is saying</h2>
+    <div class="divider"></div>
+    <p>4.6 stars on Google from 130 reviews · 4.6 on Uber Eats · 4.6 on DoorDash. Open 8 AM–9 PM every day.</p>
+    <div class="reviews">
+      <article class="review"><div class="stars">★★★★★</div><p>“It was a really good tasting pupusa pizza. It fed 5 of us! Authentic and great customer service!”</p><footer><b>M Ortiz</b> · Google · Nov 2026</footer></article>
+      <article class="review"><div class="stars">★★★★★</div><p>“Baleada #4 HUGE, filling, and very good, house-made tortilla; 4 pupusas oozing with crispy cheese.”</p><footer><b>Jessica G</b> · DoorDash · Jun 25, 2026</footer></article>
+      <article class="review"><div class="stars">★★★★★</div><p>“The food is amazing. I wanted the melon drink but they were out, the blackberry may have been an even better choice. It's so good.”</p><footer><b>Jack R.</b> · Uber Eats · Mar 8, 2026</footer></article>
+    </div>
+    <div class="chips"><span class="chip">Catering</span><span class="chip">Delivery</span><span class="chip">Takeout</span><span class="chip">Dine In</span><span class="chip">Kids' Menu</span></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:20px">
+  <div class="wrap center">
+    <p class="eyebrow">Good to know</p>
+    <h2>Frequently asked questions</h2>
+    <div class="divider"></div>
+    <div class="faq">
+      <details><summary>What are you known for?</summary><p>Pupusas — all eight kinds at $4.25 — and baleadas, especially the Baleada Loca and Baleada #4. Also the Loca, a pizza-sized pupusa, and breakfasts like Tipico and Desayuno Bonanza.</p></details>
+      <details><summary>What meals do you serve?</summary><p>Breakfast, lunch, and dinner — open 8 AM to 9 PM every day. Desayunos are served alongside the full menu of pupusas, baleadas, sopas, pollo, almuerzo, mariscos, Mexican dishes, and tacos.</p></details>
+      <details><summary>Do you offer delivery or takeout?</summary><p>Yes — takeout by phone at <a href="tel:+17049005600">(704) 900-5600</a>, and delivery through Uber Eats and DoorDash.</p></details>
+      <details><summary>Where are you located?</summary><p>5015 N Tryon St Ste 120, Charlotte, NC 28213 — about 15 minutes / 10.7 miles from 1809 Greymouth Rd via I-85 S.</p></details>
+      <details><summary>What areas do you serve?</summary><p>The restaurant is in Charlotte, NC, on N Tryon St near University City, and delivers through Uber Eats and DoorDash to the surrounding Charlotte area.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="location">
+  <div class="wrap">
+    <p class="eyebrow">Our location</p>
+    <h2>Come find us on N Tryon St</h2>
+    <div class="loc-grid">
+      <a class="loc-map" href="https://www.google.com/maps/place/Pupusas+%26+Baleadas/@35.2584552,-80.7826784,17z/data=!4m7!3m6!1s0x88541f446a65abc1:0x16b35610a6263c81!8m2!3d35.2584552!4d-80.7826784!10e2!16s%2Fg%2F11xyc_qbdl" target="_blank" rel="noopener">
+        <img src="https://img.cdn4dd.com/cdn-cgi/image/fit=cover,width=1000,height=300,format=auto,quality=80/https://doordash-static.s3.amazonaws.com/media/store/header/fc5a29f4-2057-4ed5-87d6-045883b42e43.jpg" alt="Map — Pupusas &amp; Baleadas, 5015 N Tryon St, Charlotte" loading="lazy">
+        <span>Open in Google Maps →</span>
+      </a>
+      <div class="loc-card">
+        <h3>Pupusas &amp; Baleadas</h3>
+        <p>Salvadoran &amp; Honduran · Charlotte, NC</p>
+        <div class="row"><b>Address</b><a href="https://www.google.com/maps/place/Pupusas+%26+Baleadas/@35.2584552,-80.7826784,17z/data=!4m7!3m6!1s0x88541f446a65abc1:0x16b35610a6263c81!8m2!3d35.2584552!4d-80.7826784!10e2!16s%2Fg%2F11xyc_qbdl" target="_blank" rel="noopener">5015 N Tryon St Ste 120, Charlotte, NC 28213</a></div>
+        <div class="row"><b>Contact</b><a href="tel:+17049005600">(704) 900-5600</a> · <a href="https://www.google.com/maps/place/Pupusas+%26+Baleadas/@35.2584552,-80.7826784,17z/data=!4m7!3m6!1s0x88541f446a65abc1:0x16b35610a6263c81!8m2!3d35.2584552!4d-80.7826784!10e2!16s%2Fg%2F11xyc_qbdl" target="_blank" rel="noopener">Get directions</a></div>
+        <div class="row"><b>Hours — <span id="openNow">today</span></b>
+          <div class="hours-line"><span>Monday – Sunday</span><span>8:00 AM – 9:00 PM</span></div>
+          <p style="font-size:.85rem;margin-top:6px">Google Maps lists 8 AM–9 PM daily. Uber Eats lists a 8:30 PM close — call ahead late in the evening.</p>
+        </div>
+        <a class="btn" href="https://www.ubereats.com/store/pupusas-y-baleadas-charlotte-nc/c90MUByNRSeGY5M7lRnaTQ" target="_blank" rel="noopener">Order online</a>
+        <p style="margin-top:12px;text-align:center"><a href="https://www.doordash.com/store/Pupusas-Baleadas-Charlotte-36580721/" target="_blank" rel="noopener">Or order on DoorDash →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="wrap">
+    <p class="eyebrow">Our menu</p>
+    <h2>The full menu, with prices</h2>
+    <p style="max-width:640px;margin-top:12px">Prices from Uber Eats, read Dec 2, 2026. DoorDash prices run slightly higher. Prices may change — call <a href="tel:+17049005600" style="color:var(--green-dark);font-weight:700">(704) 900-5600</a> to confirm.</p>
+    <div class="menu-layout" style="margin-top:36px">
+      <aside class="menu-side">
+        <input type="search" id="menuSearch" placeholder="Search the menu…" aria-label="Search the menu">
+        <nav id="catNav">
+          <a href="#cat-pupusas" class="active">Pupusas</a>
+          <a href="#cat-locas">Locas</a>
+          <a href="#cat-baleadas">Baleadas</a>
+          <a href="#cat-desayunos">Desayunos</a>
+          <a href="#cat-sopas">Sopas</a>
+          <a href="#cat-pollo">Chicken Dishes</a>
+          <a href="#cat-almuerzo">Almuerzo</a>
+          <a href="#cat-mariscos">Mariscos</a>
+          <a href="#cat-mexicano">Menu Mexicano</a>
+          <a href="#cat-tacos">Tacos</a>
+          <a href="#cat-ninos">Niños</a>
+          <a href="#cat-postres">Postres</a>
+          <a href="#cat-burrita">Burrita</a>
+          <a href="#cat-drinks">Drinks</a>
+          <a href="#cat-extras">DoorDash extras</a>
+        </nav>
+        <p class="note">All pupusas $4.25. All kids' plates $10.85. Horchata 24 oz $6.00 / 32 oz $7.00.</p>
+      </aside>
+      <div>
+        <div class="most">
+          <article class="dish-card"><div class="bd"><h3>Pupusa Revuelta</h3><p>Beans, pork &amp; cheese.</p><p class="price">$4.25</p></div></article>
+          <article class="dish-card"><div class="bd"><h3>Loca</h3><p>Pizza-sized pupusa.</p><p class="price">$14.00</p></div></article>
+          <article class="dish-card"><div class="bd"><h3>Baleada #4</h3><p>With chicken or steak.</p><p class="price">$8.00</p></div></article>
+          <article class="dish-card"><div class="bd"><h3>Tipico</h3><p>Classic breakfast plate.</p><p class="price">$11.85</p></div></article>
+        </div>
+
+        <div class="cat" id="cat-pupusas"><h2>Pupusas — all $4.25</h2><div class="dishes">
+          <div class="dish"><div><h3>Cheese / Queso</h3><p>Classic cheese pupusa.</p></div><span class="price">$4.25</span></div>
+          <div class="dish"><div><h3>Jalapeño with Cheese</h3><p>Cheese pupusa with jalapeño.</p></div><span class="price">$4.25</span></div>
+          <div class="dish"><div><h3>Pork Rinds with Cheese / Chicharrón con Queso</h3><p>Chicharrón and cheese.</p></div><span class="price">$4.25</span></div>
+          <div class="dish"><div><h3>Beans with Cheese / Frijoles con Queso</h3><p>Beans and cheese.</p></div><span class="price">$4.25</span></div>
+          <div class="dish"><div><h3>Loroco with Cheese</h3><p>Loroco and cheese.</p></div><span class="price">$4.25</span></div>
+          <div class="dish"><div><h3>Squash with Cheese / Ayote con Queso</h3><p>Squash and cheese.</p></div><span class="price">$4.25</span></div>
+          <div class="dish"><div><h3>Chicken with Cheese / Pollo con Queso</h3><p>Chicken and cheese.</p></div><span class="price">$4.25</span></div>
+          <div class="dish"><div><h3>Beans, Pork, and Cheese / Revuelta</h3><p>The mixed pupusa — beans, pork, and cheese.</p></div><span class="price">$4.25</span></div>
+        </div></div>
+
+        <div class="cat" id="cat-locas"><h2>Locas</h2><div class="dishes">
+          <div class="dish"><div><h3>Mini Loca</h3><p>A smaller Loca.</p></div><span class="price">$5.70</span></div>
+          <div class="dish"><div><h3>Loca</h3><p>Pizza-sized pupusa with beans, cheese, loroco, pork rinds.</p></div><span class="price">$14.00</span></div>
+        </div></div>
+
+        <div class="cat" id="cat-baleadas"><h2>Baleadas</h2><div class="dishes">
+          <div class="dish"><div><h3>Baleada #1</h3><p>Beans, cheese &amp; cream.</p></div><span class="price">$5.00</span></div>
+          <div class="dish"><div><h3>Baleada #2</h3><p>Beans, cheese, cream &amp; eggs.</p></div><span class="price">$6.50</span></div>
+          <div class="dish"><div><h3>Baleada #3</h3><p>Beans, cheese, cream, eggs &amp; avocado.</p></div><span class="price">$7.00</span></div>
+          <div class="dish"><div><h3>Baleada #4</h3><p>Beans, cheese, cream &amp; eggs, plus chicken or steak.</p></div><span class="price">$8.00</span></div>
+          <div class="dish"><div><h3>Baleada Loca</h3><p>The loaded baleada.</p></div><span class="price">$14.00</span></div>
+          <div class="dish"><div><h3>Baleada #5 — Mixta</h3><p>Mixed baleada.</p></div><span class="price">$10.50</span></div>
+        </div></div>
+
+        <div class="cat" id="cat-desayunos"><h2>Desayunos</h2><div class="dishes">
+          <div class="dish"><div><h3>Tipico</h3><p>Classic Salvadoran breakfast.</p></div><span class="price">$11.85</span></div>
+          <div class="dish"><div><h3>Pan De Desayuno</h3><p>Breakfast bread plate.</p></div><span class="price">$9.30</span></div>
+          <div class="dish"><div><h3>Ranchero</h3><p>Ranchero breakfast.</p></div><span class="price">$11.85</span></div>
+          <div class="dish"><div><h3>Tipico Con Carne</h3><p>Tipico with meat.</p></div><span class="price">$14.70</span></div>
+          <div class="dish"><div><h3>Desayuno Bonanza</h3><p>The big breakfast.</p></div><span class="price">$21.50</span></div>
+        </div></div>
+
+        <div class="cat" id="cat-sopas"><h2>Sopas</h2><div class="dishes">
+          <div class="dish"><div><h3>Chicken / Gallina</h3><p>Chicken soup.</p></div><span class="price">$19.75</span></div>
+          <div class="dish"><div><h3>Tripe Soup / Mondongo</h3><p>Tripe soup.</p></div><span class="price">$21.50</span></div>
+          <div class="dish"><div><h3>Beef / Res</h3><p>Beef soup.</p></div><span class="price">$20.50</span></div>
+          <div class="dish"><div><h3>Seafood / Mariscos</h3><p>Seafood soup.</p></div><span class="price">$24.95</span></div>
+        </div></div>
+
+        <div class="cat" id="cat-pollo"><h2>Chicken Dishes / Platos De Pollo</h2><div class="dishes">
+          <div class="dish"><div><h3>Chicken Salad / Ensalada De Pollo</h3><p>Chicken salad.</p></div><span class="price">$14.95</span></div>
+          <div class="dish"><div><h3>Pan Relleno</h3><p>Stuffed bread with chicken.</p></div><span class="price">$12.90</span></div>
+          <div class="dish"><div><h3>Pollo Con Tajadas</h3><p>Chicken with fried plantain slices.</p></div><span class="price">$18.50</span></div>
+          <div class="dish"><div><h3>Fried Tacos / Tacos Dorados</h3><p>Crispy fried tacos.</p></div><span class="price">$11.85</span></div>
+          <div class="dish"><div><h3>Pollo Guisado</h3><p>Stewed chicken.</p></div><span class="price">$13.40</span></div>
+          <div class="dish"><div><h3>Pollo en Crema</h3><p>Chicken in cream sauce.</p></div><span class="price">$13.40</span></div>
+        </div></div>
+
+        <div class="cat" id="cat-almuerzo"><h2>Almuerzo</h2><div class="dishes">
+          <div class="dish"><div><h3>Yuca Con Chicharron</h3><p>Cassava with pork rinds.</p></div><span class="price">$16.50</span></div>
+          <div class="dish"><div><h3>Carne Asada</h3><p>Grilled steak.</p></div><span class="price">$18.50</span></div>
+          <div class="dish"><div><h3>Tacos Dorados Hondureños</h3><p>Honduran fried tacos.</p></div><span class="price">$13.00</span></div>
+          <div class="dish"><div><h3>Burritas Hondureñas</h3><p>Honduran burritas.</p></div><span class="price">$7.50</span></div>
+          <div class="dish"><div><h3>Burritas Hondureñas Con Carne</h3><p>Honduran burritas with meat.</p></div><span class="price">$11.50</span></div>
+        </div></div>
+
+        <div class="cat" id="cat-mariscos"><h2>Mariscos</h2><div class="dishes">
+          <div class="dish"><div><h3>Fried Fish / Mojarra Frita</h3><p>Fried fish.</p></div><span class="price">$17.50</span></div>
+          <div class="dish"><div><h3>Garlic Shrimp / Camarones Ajillo</h3><p>Shrimp in garlic.</p></div><span class="price">$18.99</span></div>
+          <div class="dish"><div><h3>Shrimp in Red Salsa / Camarones en Salsa Roja</h3><p>Shrimp in red salsa.</p></div><span class="price">$18.99</span></div>
+          <div class="dish"><div><h3>Fried Fish with Fried Bananas / Mojarra Frita Con Tajadas</h3><p>Fried fish with fried plantains.</p></div><span class="price">$18.50</span></div>
+        </div></div>
+
+        <div class="cat" id="cat-mexicano"><h2>Menu Mexicano</h2><div class="dishes">
+          <div class="dish"><div><h3>Sopes</h3><p>Mexican sopes.</p></div><span class="price">$5.00</span></div>
+          <div class="dish"><div><h3>Pozole</h3><p>Pozole soup.</p></div><span class="price">$15.00</span></div>
+          <div class="dish"><div><h3>Menudo</h3><p>Menudo soup.</p></div><span class="price">$17.00</span></div>
+          <div class="dish"><div><h3>Quesadilla</h3><p>Cheese quesadilla.</p></div><span class="price">$13.00</span></div>
+          <div class="dish"><div><h3>Enchiladas Verdes o Rojas De Pollo</h3><p>Chicken enchiladas, green or red.</p></div><span class="price">$13.00</span></div>
+          <div class="dish"><div><h3>Tortas</h3><p>Mexican sandwich.</p></div><span class="price">$14.00</span></div>
+        </div></div>
+
+        <div class="cat" id="cat-tacos"><h2>Tacos</h2><div class="dishes">
+          <div class="dish"><div><h3>Al Pastor</h3><p>Al pastor taco.</p></div><span class="price">$4.00</span></div>
+          <div class="dish"><div><h3>Quesabirria</h3><p>Birria quesadilla taco.</p></div><span class="price">$17.00</span></div>
+          <div class="dish"><div><h3>Carne Asada</h3><p>Steak taco.</p></div><span class="price">$4.00</span></div>
+          <div class="dish"><div><h3>Chorizo</h3><p>Chorizo taco.</p></div><span class="price">$4.00</span></div>
+          <div class="dish"><div><h3>Tacos Embarazados</h3><p>Embarazados tacos.</p></div><span class="price">$4.50</span></div>
+          <div class="dish"><div><h3>Tacos Acorazados</h3><p>Acorazados tacos.</p></div><span class="price">$4.00</span></div>
+          <div class="dish"><div><h3>Huarache</h3><p>Huarache.</p></div><span class="price">$8.00</span></div>
+          <div class="dish"><div><h3>Chicken / Pollo</h3><p>Chicken taco.</p></div><span class="price">$4.00</span></div>
+        </div></div>
+
+        <div class="cat" id="cat-ninos"><h2>Niños — all $10.85</h2><div class="dishes">
+          <div class="dish"><div><h3>Chicken Nuggets with Fries</h3><p>Kids' plate.</p></div><span class="price">$10.85</span></div>
+          <div class="dish"><div><h3>Fried Chicken / Pollo Frito</h3><p>Kids' plate.</p></div><span class="price">$10.85</span></div>
+          <div class="dish"><div><h3>Ham Sandwich / Sandwich De Jamon</h3><p>Kids' plate.</p></div><span class="price">$10.85</span></div>
+          <div class="dish"><div><h3>Chicken Sandwich / Sandwich De Pollo</h3><p>Kids' plate.</p></div><span class="price">$10.85</span></div>
+        </div></div>
+
+        <div class="cat" id="cat-postres"><h2>Postres</h2><div class="dishes">
+          <div class="dish"><div><h3>Nuegados</h3><p>Sweet dessert.</p></div><span class="price">$8.80</span></div>
+          <div class="dish"><div><h3>Chocobanano</h3><p>Chocolate banana dessert.</p></div><span class="price">$3.10</span></div>
+        </div></div>
+
+        <div class="cat" id="cat-burrita"><h2>Burrita</h2><div class="dishes">
+          <div class="dish"><div><h3>Burrita Regular</h3><p>Burrita.</p></div><span class="price">$8.50</span></div>
+          <div class="dish"><div><h3>Burrita Con Carne</h3><p>Burrita with meat.</p></div><span class="price">$12.50</span></div>
+        </div></div>
+
+        <div class="cat" id="cat-drinks"><h2>Drinks</h2><div class="dishes">
+          <div class="dish"><div><h3>Horchata 24 oz</h3><p>Cold horchata.</p></div><span class="price">$6.00</span></div>
+          <div class="dish"><div><h3>Horchata 32 oz</h3><p>Cold horchata, large.</p></div><span class="price">$7.00</span></div>
+        </div></div>
+
+        <div class="cat" id="cat-extras"><h2>DoorDash-only extras</h2><p style="margin-bottom:16px">These items appear on DoorDash, not on the Uber Eats menu above. DoorDash prices run slightly higher than Uber Eats.</p><div class="dishes">
+          <div class="dish"><div><h3>Caracol / Conch soup</h3><p>DoorDash only.</p></div><span class="price">$32.00</span></div>
+          <div class="dish"><div><h3>Arroz Chino</h3><p>DoorDash only.</p></div><span class="price">$16.00</span></div>
+          <div class="dish"><div><h3>Burrito Bonanza</h3><p>DoorDash only.</p></div><span class="price">$16.00</span></div>
+          <div class="dish"><div><h3>Burrito Regular</h3><p>DoorDash only.</p></div><span class="price">$14.00</span></div>
+          <div class="dish"><div><h3>Empanadas de Leche</h3><p>DoorDash only.</p></div><span class="price">$10.00</span></div>
+          <div class="dish"><div><h3>Mini Pollo Con Tajadas</h3><p>DoorDash only.</p></div><span class="price">$12.50</span></div>
+          <div class="dish"><div><h3>Curtido</h3><p>DoorDash only.</p></div><span class="price">$1.50</span></div>
+          <div class="dish"><div><h3>Salsa</h3><p>DoorDash only.</p></div><span class="price">$1.00</span></div>
+          <div class="dish"><div><h3>Tortilla</h3><p>DoorDash only.</p></div><span class="price">$2.00</span></div>
+        </div></div>
+
+        <p style="margin-top:8px"><a class="btn" href="https://www.ubereats.com/store/pupusas-y-baleadas-charlotte-nc/c90MUByNRSeGY5M7lRnaTQ" target="_blank" rel="noopener">Order on Uber Eats</a> &nbsp; <a class="btn ghost" href="https://www.doordash.com/store/Pupusas-Baleadas-Charlotte-36580721/" target="_blank" rel="noopener">Order on DoorDash</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="f-in">
+    <a class="logo" href="#top"><b>PUPUSAS &amp; BALEADAS</b><span>LATIN FOOD</span></a>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#story">Our Story</a>
+      <a href="#order">Catering</a>
+      <a href="#location">Contact</a>
+      <a href="tel:+17049005600">Call (704) 900-5600</a>
+    </nav>
+  </div>
+  <small>© 2026 Pupusas &amp; Baleadas · 5015 N Tryon St Ste 120, Charlotte, NC 28213 · Menu prices from Uber Eats, read Dec 2, 2026. This is an unofficial website built for the restaurant, which has no website of its own.</small>
+</footer>
+
+<script>
+(function(){
+  // menu search
+  var q=document.getElementById('menuSearch');
+  if(q){q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase();
+    document.querySelectorAll('.dish').forEach(function(d){
+      d.style.display=!v||d.textContent.toLowerCase().indexOf(v)>-1?'':'none';
+    });
+    document.querySelectorAll('.cat').forEach(function(c){
+      var any=false;
+      c.querySelectorAll('.dish').forEach(function(d){if(d.style.display!=='none')any=true;});
+      c.style.display=any?'':'none';
+    });
+  });}
+  // active category link on scroll
+  var links=document.querySelectorAll('#catNav a');
+  var cats=document.querySelectorAll('.cat');
+  function onScroll(){
+    var pos=window.scrollY+140,cur=null;
+    cats.forEach(function(c){if(c.offsetTop<=pos)cur=c.id;});
+    links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+cur);});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // open-now indicator (Google hours: 8 AM–9 PM daily)
+  var now=new Date(),h=now.getHours()+now.getMinutes()/60,el=document.getElementById('openNow');
+  if(el){el.textContent=(h>=8&&h<21)?'Open now · closes 9 PM':'Closed · opens 8 AM';}
+})();
+</script>
+</body>
+</html>
